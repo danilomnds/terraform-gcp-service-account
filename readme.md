@@ -44,7 +44,6 @@ module "sa" {
   project              = "project_id"
   display_name         = "usually the same account_id value"
   description          = "Service request number"
-
   members              = ["group:GRP_GCP-SYSTEM-PRD@yourdomain.com.br"]
   key_admin_role       = true
   key_admin_members    = ["user:admin@yourdomain.com.br"]
