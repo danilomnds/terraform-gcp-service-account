@@ -29,7 +29,7 @@ module "sa" {
   account_id   = "service-account-name"
   project      = "project_id"
   display_name = "usually the same account_id value"
-  description  = "mandatory, pls add the XTTS service request number"  
+  description  = "Service request number"  
 }
 output "account_id" {
   value = module.sa.account_id
@@ -43,7 +43,7 @@ module "sa" {
   account_id           = "service-account-name"
   project              = "project_id"
   display_name         = "usually the same account_id value"
-  description          = "Service Request number"
+  description          = "Service request number"
 
   members              = ["group:GRP_GCP-SYSTEM-PRD@yourdomain.com.br"]
   key_admin_role       = true
